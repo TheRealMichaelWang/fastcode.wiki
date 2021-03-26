@@ -39,4 +39,4 @@ procedure count(n) {
 a = 10
 count(a)
 ```
-the variable `a` would be set to `0` even though it was set to `10` when we passed it into `count`. Keep in mind that tis is a common practice and it's done to avoid cloning values on a per-function basis. 
+the variable `a` would be set to `-1` even though it was set to `10` when we passed it into `count`. Keep in mind that tis is a common practice and it's done to avoid cloning values on a per-function basis. 
