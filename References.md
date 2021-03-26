@@ -27,3 +27,16 @@ print(a) //outputs 13
 
 ## What gets passed by reference and what doesn't?
 Any procedure argument or value with a reference data type (see [value types](https://github.com/TheRealMichaelWang/fastcode/wiki/Value-Types) for further reading) gets passed by reference automatically. Otherwise (in the case of all primitives unless specified), each value is cloned beforehand.
+
+For example, if the variable `a` is passed into the procedure `count`, 
+```
+procedure count(n) {
+    while n >= 0 {
+        printl(n)
+        n = n - 1
+    }
+}
+a = 10
+count(a)
+```
+the variable `a` would be set to `0` even though it was set to `10` when we passed it into `count`. Keep in mind that tis is a common practice and it's done to avoid cloning values on a per-function basis. 
