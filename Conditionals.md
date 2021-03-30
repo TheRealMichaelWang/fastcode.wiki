@@ -1,5 +1,8 @@
 # Conditionals
-Akin to C, FastCode doesn't implement a primitive boolean type, because they are redundant and unnecessary. Instead, conditional checks are performed by evaluating whether the conditional does not equal to ```0``` rather than checking whether a conditional equals to ```true```. 
+Akin to C, FastCode doesn't implement a primitive boolean type, because they are redundant and unnecessary. Instead, conditional checks are performed by evaluating whether the conditional does not equal to ```0``` rather than checking whether a conditional equals to ```true```.
+
+## Syntax
+FastCode doesn't require expressions to be encapsulated with ```(``` and ```)```, but you can if you'd like. 
 
 ##So what does the ```true``` and ```false``` keywords actually do?
 Like, the ```null``` keyword, they are substituted with ```0``` and ```1``` respectively during the tokenization process. 
