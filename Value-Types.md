@@ -4,6 +4,9 @@ Since FastCode aims to automate as much value-typing as possible, it maintains a
 ## Primitive Data Types
 * Numbers - Any numerical value is represented as a standard IEEE float.
 * Characters - Characters are represented as unsigned, byte-sized values.
+* Null - null has its own type. It can be referenced using the ```null``` keyword.
+
+Note: If you're wondering how conditionals are evaluated without a primitive boolean type, see [this wiki page](https://github.com/TheRealMichaelWang/fastcode/wiki/Conditionals).
 
 ## Reference Data Types
 * Structures - Each structure has a list of properties which be accessed and used like variables.
