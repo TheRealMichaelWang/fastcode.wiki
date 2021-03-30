@@ -10,7 +10,7 @@ Note: If you're wondering how conditionals are evaluated without a primitive boo
 
 ## Reference Data Types
 * Structures - Each structure has a list of properties which be accessed and used like variables.
-* Arrays - For speed improvements, Arrays are NOT implemented as a linked list. That being said, array concatenation is MUCH slower.
+* Arrays - For speed improvements, Arrays are NOT implemented as a linked list. That being said, array concatenation is MUCH slower. For further reading about arrays and how strings are implemented, please refer to [this wiki page](https://github.com/TheRealMichaelWang/fastcode/wiki/Conditionals).
 
 ## Type Checking
 FastCode is dynamically type checked, so you don't have to worry about specifying any types beforehand.
