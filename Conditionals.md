@@ -4,7 +4,7 @@ Akin to C, FastCode doesn't implement a primitive boolean type, because they are
 ## Syntax
 FastCode doesn't require expressions to be encapsulated with ```(``` and ```)```, but you can if you'd like. 
 
-##So what does the ```true``` and ```false``` keywords actually do?
+## So what does the ```true``` and ```false``` keywords actually do?
 Like, the ```null``` keyword, they are substituted with ```0``` and ```1``` respectively during the tokenization process. 
 
 For example, if you try,
