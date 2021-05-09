@@ -14,6 +14,9 @@
 * [Conditionals](https://github.com/TheRealMichaelWang/fastcode/wiki/Conditionals)
 * [Control Structures](https://github.com/TheRealMichaelWang/fastcode/wiki/Control-Structures)
 
+### Extensibility, Modulization
+* [Groups](https://github.com/TheRealMichaelWang/fastcode/wiki/Groups)
+
 ## A Quick Guide
 
 ### If...Elif...Else
