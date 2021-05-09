@@ -2,10 +2,13 @@
 
 ## Documentation
 
-### Values, Referencing, and Garbage Collection
+### Variables and Garbage Collection
+* [Variables](https://github.com/TheRealMichaelWang/fastcode/wiki/Variables)
+* [Garbage Collection](https://github.com/TheRealMichaelWang/fastcode/wiki/Garbage-Collection)
+
+### Values and References
 * [Value](https://github.com/TheRealMichaelWang/fastcode/wiki/Value-Types)
 * [References](https://github.com/TheRealMichaelWang/fastcode/wiki/References)
-* [Garbage Collection](https://github.com/TheRealMichaelWang/fastcode/wiki/Garbage-Collection)
 
 ### Flow Control
 * [Conditionals](https://github.com/TheRealMichaelWang/fastcode/wiki/Conditionals)
