@@ -50,4 +50,4 @@ endgroup
 ```
 Instead of typing ```abs@math```, you'd only have to type ```abs```.
 
-Note that group identifier preprocessing doesn't apply to variables, constants included.
+Note that group identifier preprocessing doesn't apply to constants, but applies to everything else (structures, procedures, and variables).
