@@ -63,7 +63,8 @@ or making a static one...
 
 or making a constant one...
 
-```const myconst 10```
+```const myconst = 10```
+Note: Grouping doesn't apply to constants.
 
 ### Operators
 
